@@ -40,12 +40,19 @@ body {
 
 .profile-header h1 {
     font-size: 30px;
-    color: black;
+    color: rgb(235, 221, 26);
 
     margin-bottom: 10px;
 }
 
 .profile-header h2 {
+    font-size: 30px;
+    color: black;
+
+    margin-bottom: 10px;
+}
+
+.profile-header h3 {
     font-size: 16px;
     font-weight: 500;
 
@@ -54,7 +61,7 @@ body {
     margin-bottom: 20px;
 }
 
-.profile-header h3 {
+.profile-header h4 {
     font-size: 16px;
     font-weight: 500;
 
